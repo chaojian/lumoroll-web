@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — LumoRoll</title>
+  <style>
+    :root {
+      --bg: #070709;
+      --surface: #121216;
+      --border: rgba(255, 255, 255, 0.10);
+      --text: #f5f5f7;
+      --muted: #a1a1ac;
+      --amber: #f5a623;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+    }
+    header {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 26px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      font-size: 14px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--amber); }
+    nav a { color: var(--muted); text-decoration: none; font-size: 14px; margin-left: 18px; }
+    nav a:hover { color: var(--amber); }
+    main {
+      max-width: 780px;
+      margin: 36px auto 72px;
+      padding: 0 24px;
+    }
+    h1 { font-size: 30px; margin-bottom: 8px; }
+    .meta { color: var(--amber); font-size: 13px; font-family: ui-monospace, Menlo, monospace; margin-bottom: 28px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 16px; color: #ffffff; margin-bottom: 8px; }
+    p { color: var(--muted); font-size: 14.5px; }
+    a { color: var(--amber); }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="../"><span class="dot"></span>LUMOROLL</a>
+    <nav>
+      <a href="../">Home</a>
+      <a href="../privacy/">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Technical Support / 技术支持</h1>
+    <div class="meta">LUMOROLL SUPPORT CENTER · SUPPORT@LUMOROLL.APP</div>
+
+    <div class="card">
+      <h2>How do I restore my PRO subscription or Lifetime purchase? / 如何恢复已购 PRO？</h2>
+      <p>
+        Open LumoRoll → tap the <strong>More (3×3 grid)</strong> button → <strong>PRO</strong> → tap <strong>Restore</strong> at the bottom of the screen. Make sure you are signed in with the same Apple Account used for the original purchase.<br />
+        打开 LumoRoll → 点击底部「更多（九宫格）」→ 点击「PRO」→ 点击页面底部「恢复购买」即可。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>How do I cancel or manage my subscription? / 如何管理或取消订阅？</h2>
+      <p>
+        Subscriptions are managed directly by Apple. On your iPhone, go to <strong>Settings → Apple Account → Subscriptions → LumoRoll</strong>. Canceling at least 24 hours before the end of your 3-day free trial or billing cycle prevents renewal.<br />
+        在 iPhone 上前往「设置 → Apple 账户 → 订阅 → LumoRoll」即可随时查看或取消订阅。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Are my photos uploaded to any server? / 照片会上传到云端吗？</h2>
+      <p>
+        Never. All film LUT rendering, 24+ tool Pro Film Lab edits, custom recipes, and your Roll library stay 100% on your iPhone.<br />
+        绝不会。所有胶片渲染、暗房精调、配方库与胶卷库均 100% 存储在您的本机设备中。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Contact Us / 联系客服</h2>
+      <p>
+        For bug reports, feature suggestions, or refund assistance, email us at
+        <a href="mailto:support@lumoroll.app">support@lumoroll.app</a>. We typically reply within 24 hours.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
